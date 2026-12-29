@@ -40,19 +40,29 @@ Agenda helps you plan the day, see what is happening now, and keep track of what
 ## Screens
 
 ### 1. Daily agenda
-![Daily agenda](ads/agenda-ad-1.png)
+
+<img width="1080" height="1350" alt="agenda-ad-1" src="https://github.com/user-attachments/assets/4b0c7932-aa7a-4f9c-9c71-5ee986096c30" />
+
 
 ### 2. Reminders
-![Reminders](ads/agenda-ad-2.png)
+
+<img width="1080" height="1350" alt="agenda-ad-2" src="https://github.com/user-attachments/assets/17e33320-0add-4a03-bdd1-af42aea6d250" />
+
 
 ### 3. Notes
-![Notes](ads/agenda-ad-3.png)
+
+<img width="1080" height="1350" alt="agenda-ad-3" src="https://github.com/user-attachments/assets/5b979f59-ad08-49b5-a1c4-c1d83a5962ab" />
+
 
 ### 4. Plan ahead
-![Plan ahead](ads/agenda-ad-4.png)
+
+<img width="1080" height="1350" alt="agenda-ad-4" src="https://github.com/user-attachments/assets/9962a0e0-3f91-4761-8ab9-8617539dea84" />
+
 
 ### 5. Phone and tablet
-![Phone and tablet](ads/agenda-ad-5.png)
+
+<img width="1080" height="1350" alt="agenda-ad-5" src="https://github.com/user-attachments/assets/97d569f4-9763-45aa-9a6b-9286f7108112" />
+
 
 ## Install
 
