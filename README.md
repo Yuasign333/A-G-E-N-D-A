@@ -70,7 +70,8 @@ Agenda helps you plan the day, see what is happening now, and keep track of what
 Open https://rebel-track-time-sync.base44.app/ in your browser. No install needed.
 
 ### Android
-**Download:** `APK_DOWNLOAD_LINK_HERE`
+**Download:** [⬇ Download Agenda.apk](Agenda.apk?raw=true)
+
 
 1. Download `Agenda.apk`.
 2. Open the file and allow "Install unknown apps" if asked.
